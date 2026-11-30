@@ -1,4 +1,4 @@
-# Electricity Usage Analyzer
+# Electricity Usage Analyzer .
 
 [![Live application](https://img.shields.io/badge/Live_application-Open_Voltwise-22785a?style=for-the-badge)](https://electricity-usage-analyzer.vercel.app)
 
